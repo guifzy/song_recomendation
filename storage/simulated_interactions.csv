@@ -1,0 +1,201 @@
+user,item,rating
+user_1,A Thousand Years,3
+user_1,Praying,3
+user_1,Give Me Everything,2
+user_1,Light It Up (feat. Nyla & Fuse ODG) [Remix],1
+user_1,You're Mine (Eternal),5
+user_1,Boom Clap - From the Motion Picture Das Schicksal ist ein mieser Verr鋞er,4
+user_1,Desire,4
+user_1,Run the World (Girls),3
+user_1,International Love,5
+user_1,IDGAF,3
+user_2,In My Blood,4
+user_2,Friends (with BloodPop?,4
+user_2,Rich Boy,4
+user_2,Rolling in the Deep,1
+user_2,Sheezus,2
+user_2,You Da One,3
+user_2,Lay It All on Me,3
+user_2,Feel This Moment (feat. Christina Aguilera),1
+user_2,Thinking out Loud,3
+user_2,Rock That Body,1
+user_3,Closer,2
+user_3,Let Me,3
+user_3,Applause,4
+user_3,Happier,5
+user_3,Team,3
+user_3,End Game,1
+user_3,PILLOWTALK,5
+user_3,Wings,4
+user_3,Treasure,4
+user_3,Behind Your Back,1
+user_4,La La La (Brasil 2014) (feat. Carlinhos Brown),4
+user_4,Roar,4
+user_4,Love Incredible (feat. Camila Cabello),3
+user_4,Made In The USA,4
+user_4,24K Magic,2
+user_4,Bad Liar,4
+user_4,#thatPOWER,3
+user_4,Rockabye (feat. Sean Paul & Anne-Marie),3
+user_4,Water Under the Bridge,3
+user_4,Gorilla,3
+user_5,NO,2
+user_5,IDGAF,4
+user_5,Tonight (I'm Fuckin' You),1
+user_5,Heroes (we could be),2
+user_5,Don't You Worry Child - Radio Edit,3
+user_5,Price Tag,5
+user_5,Waves - Robin Schulz Radio Edit,2
+user_5,You're Mine (Eternal),2
+user_5,Close,3
+user_5,Take It Off,5
+user_6,Words as Weapons,3
+user_6,Kissing Strangers - Remix,5
+user_6,Daylight,2
+user_6,Underneath the Tree,1
+user_6,There's Nothing Holdin' Me Back,2
+user_6,Lemon,1
+user_6,Younger Now,1
+user_6,Try Sleeping with a Broken Heart,1
+user_6,Meet Me Halfway,4
+user_6,Let Me Love You (Until You Learn To Love Yourself),4
+user_7,Cheap Thrills,2
+user_7,Turning Page,5
+user_7,"Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack)",1
+user_7,MOVE TO MIAMI,2
+user_7,Genie In a Bottle,1
+user_7,Cheers (Drink To That),2
+user_7,True Colors,5
+user_7,Sugar,2
+user_7,Desire,5
+user_7,Youth (feat. Khalid),3
+user_8,Uptown Funk,4
+user_8,The Cure,2
+user_8,Everybody Talks,4
+user_8,Rockabye (feat. Sean Paul & Anne-Marie),2
+user_8,Under Control,5
+user_8,Start,3
+user_8,Run Away With Me,3
+user_8,"Hold On, We're Going Home",1
+user_8,Slide (feat. Frank Ocean & Migos),3
+user_8,Happier,5
+user_9,Side To Side,3
+user_9,Work,1
+user_9,Made In The USA,2
+user_9,Champagne Problems,4
+user_9,Elastic Heart,1
+user_9,Company,4
+user_9,St Jude,1
+user_9,Please Don't Go,1
+user_9,Boom Clap - From the Motion Picture Das Schicksal ist ein mieser Verr鋞er,3
+user_9,Marry You,4
+user_10,Sparks,2
+user_10,Baby Don't Lie,3
+user_10,Love Somebody,4
+user_10,Takeaway,3
+user_10,Not a Bad Thing,3
+user_10,Outta Nowhere (feat. Danny Mercer),5
+user_10,Lemon,1
+user_10,Into You,3
+user_10,A Little Party Never Killed Nobody (All We Got),3
+user_10,Last Friday Night (T.G.I.F.),3
+user_11,Boom Boom,1
+user_11,On My Mind,4
+user_11,Same Old Love,4
+user_11,"Hold On, We're Going Home",1
+user_11,The Way,2
+user_11,Telephone,2
+user_11,Havana (feat. Young Thug),4
+user_11,Tired,4
+user_11,Sheezus,4
+user_11,Finally Found You,5
+user_12,Live It Up,2
+user_12,Rockabye (feat. Sean Paul & Anne-Marie),5
+user_12,We Found Love,4
+user_12,Don't Let Me Down,2
+user_12,Blow Me (One Last Kiss),4
+user_12,Take It Off,3
+user_12,Just Give Me a Reason (feat. Nate Ruess),5
+user_12,Marry You,2
+user_12,Nervous,5
+user_12,Beautiful People (feat. Khalid),5
+user_13,Fireball (feat. John Ryan),2
+user_13,Naturally,1
+user_13,Tee Shirt - Soundtrack Version,4
+user_13,Look What You Made Me Do,2
+user_13,A Little Party Never Killed Nobody (All We Got),4
+user_13,Super Bass,3
+user_13,"Taki Taki (feat. Selena Gomez, Ozuna & Cardi B)",2
+user_13,Cheers (Drink To That),5
+user_13,Good as Hell (feat. Ariana Grande) - Remix,1
+user_13,Payphone,4
+user_14,Shape of You,1
+user_14,This Town,1
+user_14,Bad Romance,2
+user_14,Under Control,2
+user_14,Roar,5
+user_14,Your Love Is My Drug,4
+user_14,Supplies,2
+user_14,Adore You,5
+user_14,Something's Got A Hold On Me - Burlesque Original Motion Picture Soundtrack,3
+user_14,Yeah 3x,3
+user_15,I Wanna Go,1
+user_15,Anaconda,5
+user_15,Club Can't Handle Me (feat. David Guetta),5
+user_15,Titanium (feat. Sia),1
+user_15,Beneath Your Beautiful,4
+user_15,It Will Rain,1
+user_15,Empire State of Mind (Part II) Broken Down,4
+user_15,What About Us,5
+user_15,We Found Love,1
+user_15,Rise,3
+user_16,Rather Be (feat. Jess Glynne),3
+user_16,Yeah 3x,3
+user_16,Higher Love,1
+user_16,Only Love Can Hurt Like This,4
+user_16,This Is How We Do,5
+user_16,Been You,1
+user_16,Castle Walls (feat. Christina Aguilera),4
+user_16,I Wanna Go,1
+user_16,For You (With Rita Ora),4
+user_16,Walks Like Rihanna,3
+user_17,2U (feat. Justin Bieber),4
+user_17,What Makes You Beautiful,3
+user_17,Raise Your Glass,2
+user_17,Someone You Loved,2
+user_17,Tee Shirt - Soundtrack Version,3
+user_17,Sparks,4
+user_17,Bad Romance,4
+user_17,Want to Want Me,5
+user_17,Cut To The Feeling,5
+user_17,Million Years Ago,4
+user_18,Not About Angels,5
+user_18,Team,5
+user_18,Truth Hurts,5
+user_18,Spark The Fire,1
+user_18,What I Need (feat. Kehlani),5
+user_18,Suit & Tie,1
+user_18,Price Tag,3
+user_18,Just Can抰 Get Enough,3
+user_18,"Let It Go - From ""Frozen / Single Version",2
+user_18,Close,1
+user_19,Made In The USA,1
+user_19,End Game,1
+user_19,Want To,1
+user_19,Marry The Night,5
+user_19,Stronger (What Doesn't Kill You),1
+user_19,Let Me Be Your Lover,3
+user_19,Invading My Mind,3
+user_19,For You (With Rita Ora),3
+user_19,Come & Get It,4
+user_19,Younger Now,5
+user_20,I Don't Care (with Justin Bieber),5
+user_20,Come & Get It,3
+user_20,There's Nothing Holdin' Me Back,2
+user_20,Focus,1
+user_20,Picky - Remix,1
+user_20,"How Far I'll Go - From ""Moana""",2
+user_20,These Days,5
+user_20,Reality (feat. Janieck Devy) - Radio Edit,3
+user_20,Company,5
+user_20,human,1
